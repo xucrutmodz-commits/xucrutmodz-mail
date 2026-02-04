@@ -1,0 +1,16 @@
+{
+	"compatibility_date": "2025-10-08",
+	"main": "src/index.ts",
+	"name": "xucrutmodz-mail",
+	"upload_source_maps": true,
+	"d1_databases": [
+		{
+			"binding": "DB",
+			"database_id": "6df1c01c-370e-4127-baaa-c010320eadd9",
+			"database_name": "xucrutmodz_db"
+		}
+	],
+	"observability": {
+		"enabled": true
+	}
+}
